@@ -1,4 +1,4 @@
-BUILD 2026.12.04-035
-Centered the Join the Community button horizontally in its invitation card, keeping it aligned vertically with the action buttons on the neighboring KJ cards. Other design and content unchanged.
+BUILD 2026.12.04-039
+KJ text overlays shifted toward the bottom, stronger lower gradient, and taller equal-size cards to give portraits more room. Steven image focus adjusted upward. This is a static design preview with fictional host schedules and a sample Steven KJ profile.
 
-Upload all extracted files, including assets and about.html, to the A2k-2 TEST repository.
+Extract and open index.html or upload extracted files to A2k-2 TEST repository. No database.
