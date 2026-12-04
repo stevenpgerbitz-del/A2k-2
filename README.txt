@@ -1,3 +1,6 @@
+BUILD: 2026.12.04-005
+Visible in the website footer. If GitHub Pages still shows an older build, refresh with Ctrl+Shift+R.
+
 ADDICTED TO KARAOKE 2.0 - V4 VINTAGE LOUNGE
 
 This is a static design preview with fictional venues, KJs and schedules.
