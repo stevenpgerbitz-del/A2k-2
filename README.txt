@@ -1,12 +1,11 @@
-ADDICTED TO KARAOKE 2.0 - VINTAGE LOUNGE V3
+ADDICTED TO KARAOKE 2.0 - V4 VINTAGE LOUNGE
 
-This is a real HTML/CSS/JavaScript design prototype, NOT a live database application.
-All sample venues, KJs and times are fictional. Forms do not submit.
+This is a static design preview with fictional venues, KJs and schedules.
+No real reviews, submissions, directions, sign-ins or database connection are active.
 
-PREVIEW: Extract ZIP, open index.html in Chrome or Edge.
+Open index.html in Chrome or Edge after extracting the ZIP.
+To update your GitHub Pages TEST repository, upload the EXTRACTED index.html, styles.css, script.js and assets folder to the repository root, replacing older files. Keep the original live site untouched.
 
-GITHUB PAGES: Extract ZIP and upload index.html, styles.css, script.js and assets/ to the ROOT of your NEW A2k-2 repository. Commit. GitHub Pages should deploy from the main branch root. Do not upload the ZIP itself as the website; upload its extracted contents.
+This revision adds three distinct venue photographs, a brass divider, a shorter hero, and an improved ticket-style banner.
 
-Includes your supplied logo, an AI-generated lounge hero photo and AI-generated walnut texture. Visual in this file was generated with Microsoft Copilot.
-
-NO Supabase credentials or database connection are included.
+Visual in this file was generated with Microsoft Copilot.
