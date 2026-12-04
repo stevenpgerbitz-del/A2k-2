@@ -1,19 +1,12 @@
-ADDICTED TO KARAOKE 2.0 - VINTAGE LOUNGE PROTOTYPE
+ADDICTED TO KARAOKE 2.0 - VINTAGE LOUNGE V3
 
-This is a static design preview. No database, accounts, or submissions are connected.
-Venue names, KJ names, and schedules are fictional examples.
+This is a real HTML/CSS/JavaScript design prototype, NOT a live database application.
+All sample venues, KJs and times are fictional. Forms do not submit.
 
-LOCAL PREVIEW:
-Open index.html in Chrome or Edge.
+PREVIEW: Extract ZIP, open index.html in Chrome or Edge.
 
-GITHUB PAGES:
-Extract this ZIP. Upload index.html, styles.css, script.js, and the assets folder to the root of a NEW test repository. Configure GitHub Pages to deploy from that repository's main branch root. Do not overwrite your existing live website.
+GITHUB PAGES: Extract ZIP and upload index.html, styles.css, script.js and assets/ to the ROOT of your NEW A2k-2 repository. Commit. GitHub Pages should deploy from the main branch root. Do not upload the ZIP itself as the website; upload its extracted contents.
 
-FILES:
-index.html - homepage and layout
-styles.css - responsive vintage lounge styling
-script.js - interactive sample listings and forms
-assets/logo.jpg - your uploaded logo
-assets/lounge.jpg - Copilot-generated illustrative lounge photograph
+Includes your supplied logo, an AI-generated lounge hero photo and AI-generated walnut texture. Visual in this file was generated with Microsoft Copilot.
 
-Visual in this file was generated with Microsoft Copilot.
+NO Supabase credentials or database connection are included.
