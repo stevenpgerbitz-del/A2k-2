@@ -34,3 +34,21 @@
 .kj-cards>.overlay-card .card-body p{margin:2px 0 5px}
 .kj-cards>.steven-card .kj-image-frame img{object-position:center 12%}
 @media(max-width:650px){.kj-cards>.overlay-card{height:430px;min-height:430px}}
+
+/* Build 041: restore the more polished Build 035 navigation treatment. */
+header{background:linear-gradient(180deg,#24170f,#120d09);border-bottom:2px solid #a7804a}
+nav{gap:22px;font-weight:700;font-size:13px}
+nav>a{display:inline-block;padding:10px 0 12px;border-bottom:2px solid transparent;transition:color .18s,border-color .18s}
+nav>a:hover,nav>a.nav-active{color:#f4ce8d;border-bottom-color:#c69b5c}
+nav .build{font-size:10px;letter-spacing:.45px;font-weight:700;border:1px solid #c59b60;color:#f3cb82;border-radius:5px;background:#28180f;padding:8px 10px}
+nav .outline{background:transparent;border:1px solid #c59b60;color:#f3d5a1;font-weight:700;border-radius:5px;padding:10px 19px}
+nav .outline:hover{background:#4c2b1d}
+@media(max-width:650px){nav{gap:10px;font-size:12px}nav>a{padding:8px 0}}
+
+/* Build 042: same height and width for venue and KJ cards. */
+#venues .card,.kj-cards>.overlay-card{height:425px;min-height:425px;max-height:425px}
+#venues .card>img{height:255px;flex:0 0 255px;object-fit:cover}
+#venues .card .card-body{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:flex-end;padding:13px 14px}
+#venues .card .actions{margin-top:auto}
+#venues .card h3{font-size:clamp(23px,2vw,29px)}
+@media(max-width:650px){#venues .card,.kj-cards>.overlay-card{height:425px;min-height:425px;max-height:425px}#venues .card>img{height:255px;flex-basis:255px}}

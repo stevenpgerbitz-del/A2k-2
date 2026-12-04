@@ -1,4 +1,4 @@
-BUILD 2026.12.04-039
-KJ text overlays shifted toward the bottom, stronger lower gradient, and taller equal-size cards to give portraits more room. Steven image focus adjusted upward. This is a static design preview with fictional host schedules and a sample Steven KJ profile.
+BUILD 2026.12.04-042
+Venue and KJ cards now have the same fixed 425px height, matching three-column widths and brass borders. Venue photo area and details were balanced within that height. Build 035 navigation styling and Build 039 floating-text KJ presentation retained. Static prototype with sample data.
 
-Extract and open index.html or upload extracted files to A2k-2 TEST repository. No database.
+Extract all files and upload to A2k-2 TEST repository.
