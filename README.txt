@@ -1,6 +1,4 @@
-BUILD 2026.12.04-006
-Changes: Header build badge, clickable viewport/screen diagnostics, shorter hero and tighter spacing for 1440x900 laptops, cache-busting stylesheet and script references.
+BUILD 2026.12.04-035
+Centered the Join the Community button horizontally in its invitation card, keeping it aligned vertically with the action buttons on the neighboring KJ cards. Other design and content unchanged.
 
-Extract all files and upload the extracted contents (including assets folder) to the root of the A2k-2 TEST repository. Replace older files. No Supabase integration. Sample venues and KJs are fictional.
-
-Visual in this file was generated with Microsoft Copilot.
+Upload all extracted files, including assets and about.html, to the A2k-2 TEST repository.

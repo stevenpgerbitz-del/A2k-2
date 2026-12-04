@@ -1,1 +1,212 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Addicted to Karaoke | Find Karaoke Near You</title><link rel="stylesheet" href="styles.css?v=006"></head><body><div class="site"><header><a href="#home" class="brand"><img src="assets/logo.jpg" alt="Addicted to Karaoke logo"><span>Addicted to Karaoke</span></a><nav><button class="build-top" id="buildInfo" title="Build and display information">BUILD 006</button><a href="#home">Home</a><a href="#venues">Find Karaoke</a><a href="#hosts">KJs</a><a href="#about">About</a><button data-modal="signin" class="outline">Sign in</button></nav></header><main><section class="hero" id="home"><div class="hero-content"><h1>Good friends.<br>Great songs.<br>Your kind of night.</h1><p>Discover karaoke nights and welcoming stages near you.</p><form id="search" class="search"><label><span aria-hidden="true">⌖</span><input aria-label="Location" value="Des Moines, IA"></label><label><span aria-hidden="true">▦</span><select aria-label="When" id="when"><option>Tonight</option><option>This weekend</option><option>Any night</option></select></label><button>Find karaoke →</button></form><div class="chips"><button data-chip="Tonight">☾ Tonight</button><button data-chip="This weekend">▦ This weekend</button><button data-chip="Within 25 miles">⌖ Within 25 miles</button></div></div></section><section id="venues" class="section"><div class="section-heading"><h2>Take the stage tonight</h2><div class="flourish"><span>✧</span></div><button id="showFilters" class="link">Explore all venues →</button></div><div class="filters" id="filters"><input id="filter" aria-label="Search venue or city" placeholder="Search venue or city"><select id="day" aria-label="Day"><option value="">All nights</option><option>Thursday</option><option>Friday</option><option>Saturday</option></select></div><div class="cards" id="venueCards"></div></section><section class="ticket" aria-label="Every voice belongs here"><div class="star">✧</div><strong>EVERY VOICE<br>BELONGS HERE.</strong><div class="ticket-mic" aria-hidden="true">🎙</div><div>Find your next favorite<br>karaoke spot.</div><div class="star">✧</div></section><section id="hosts" class="section secondary-section"><h2>Meet the KJs</h2><p>Discover the hosts who bring the music to life.</p><div class="cards host-cards" id="hostCards"></div></section><section id="about" class="section about"><div><h2>Pull up a chair.</h2><p>Find verified karaoke listings, meet local hosts, and read what the crowd is saying. Browsing is always free, with no account required.</p></div><div class="report"><h3>Something need updating?</h3><p>Report venue information, KJ details, or reviews to the administrative team.</p><button data-modal="report" class="outline">Report an issue</button></div></section></main><footer><span>© Addicted to Karaoke · Vintage lounge design prototype</span><button data-modal="report" class="link">Report an issue</button><small><strong class="build-number">Build 2026.12.04-006</strong> · Illustrative venues, hosts and schedules. Visual in this file was generated with Microsoft Copilot.</small></footer></div><dialog id="dialog"><button id="close" class="close" aria-label="Close">×</button><div id="dialogBody"></div></dialog><script src="script.js?v=006"></script></body></html>
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="#1b110e" name="theme-color"/>
+  <title>
+   Addicted to Karaoke | Built for singers, powered by KJs
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Lobster+Two:ital,wght@0,700;1,700&amp;family=Oswald:wght@500;600;700&amp;family=Playfair+Display:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+  <link href="styles.css?v=035" rel="stylesheet"/>
+ </head>
+ <body>
+  <div class="site">
+   <header>
+    <a class="brand" href="#home">
+     Addicted to Karaoke
+    </a>
+    <nav aria-label="Main navigation">
+     <button class="build" id="buildInfo">
+      BUILD 035
+     </button>
+     <a class="active" href="#home">
+      Home
+     </a>
+     <a href="#venues">
+      Find Karaoke
+     </a>
+     <a href="#hosts">
+      KJs
+     </a>
+     <a href="about.html">
+      About
+     </a>
+     <button class="signin" data-modal="signin">
+      Sign in
+     </button>
+    </nav>
+   </header>
+   <main>
+    <section class="hero" id="home">
+     <div class="hero-copy">
+      <h1>
+       Good friends.
+       <br/>
+       Great songs.
+       <br/>
+       Your kind of night.
+      </h1>
+      <p>
+       Discover karaoke nights and welcoming stages near you.
+      </p>
+      <form class="search" id="search">
+       <label>
+        <span aria-hidden="true">
+         ⌖
+        </span>
+        <input aria-label="City or ZIP" value="Des Moines, IA"/>
+       </label>
+       <label>
+        <span aria-hidden="true">
+         ▦
+        </span>
+        <select aria-label="When" id="when">
+         <option>
+          Tonight
+         </option>
+         <option>
+          This weekend
+         </option>
+         <option>
+          Any night
+         </option>
+        </select>
+       </label>
+       <button>
+        Find karaoke
+       </button>
+      </form>
+      <div class="chips">
+       <button class="selected" data-chip="Tonight">
+        Tonight
+       </button>
+       <button data-chip="This weekend">
+        This weekend
+       </button>
+       <button data-chip="Within 25 miles">
+        Within 25 miles
+       </button>
+      </div>
+     </div>
+     <div class="hero-logo">
+      <img alt="Addicted to Karaoke vintage logo" src="assets/logo.jpg"/>
+     </div>
+    </section>
+    <section class="section" id="venues">
+     <div class="section-head">
+      <h2>
+       Take the stage tonight
+      </h2>
+      <div class="divider">
+       <span>
+        ✦
+       </span>
+      </div>
+      <button class="textlink" id="showFilters">
+       Explore All Venues
+      </button>
+     </div>
+     <div class="filters" id="filters">
+      <input aria-label="Search venues" id="filter" placeholder="Search venue or city"/>
+      <select aria-label="Day" id="day">
+       <option value="">
+        All nights
+       </option>
+       <option>
+        Thursday
+       </option>
+       <option>
+        Friday
+       </option>
+       <option>
+        Saturday
+       </option>
+      </select>
+     </div>
+     <div class="cards" id="venueCards">
+     </div>
+    </section>
+    <section aria-label="Built for singers, powered by KJs" class="ticket-live">
+     <div class="ticket-center">
+      <div class="ticket-brand">
+       ADDICTED TO KARAOKE
+      </div>
+      <strong>
+       BUILT FOR SINGERS.
+       <br/>
+       POWERED BY KJs.
+      </strong>
+      <em>
+       Where every voice belongs.
+      </em>
+     </div>
+     <div class="ticket-stub">
+      <span aria-label="Ticket number 2026 001" class="ticket-serial">
+       2026 001
+      </span>
+     </div>
+    </section>
+    <section class="section hosts" id="hosts">
+     <div class="section-head">
+      <h2>
+       Meet the KJs
+      </h2>
+      <div class="divider">
+       <span>
+        ✦
+       </span>
+      </div>
+      <a class="textlink" href="#hosts">
+       Explore All KJs
+      </a>
+     </div>
+     <div class="cards hostcards" id="hostCards">
+     </div>
+    </section>
+   </main>
+   <footer>
+    <div class="footerbrand">
+     Addicted to Karaoke
+    </div>
+    <div class="footertag">
+     Built for singers, powered by KJs.
+    </div>
+    <div class="footerlinks">
+     <a href="#home">
+      Home
+     </a>
+     <a href="#venues">
+      Find Karaoke
+     </a>
+     <a href="#hosts">
+      KJs
+     </a>
+     <a href="about.html">
+      About
+     </a>
+    </div>
+    <div class="copyright">
+     © Addicted to Karaoke ·
+     <strong>
+      Build 2026.12.04-035
+     </strong>
+    </div>
+    <small>
+     Design preview with fictional listings. Visual in this file was generated with Microsoft Copilot.
+    </small>
+   </footer>
+  </div>
+  <dialog id="dialog">
+   <button aria-label="Close" class="close" id="close">
+    ×
+   </button>
+   <div id="dialogBody">
+   </div>
+  </dialog>
+  <script src="script.js?v=035">
+  </script>
+ </body>
+</html>
